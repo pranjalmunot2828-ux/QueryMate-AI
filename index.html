@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueryMate AI – Intelligent Shopping Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/logo.svg') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-area">
+                    <img src="{{ url_for('static', filename='images/logo.svg') }}" alt="QueryMate AI" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-title">QueryMate AI</span>
+                        <span class="logo-sub">Shopping Support</span>
+                    </div>
+                </div>
+                <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&times;</button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-view="chat">
+                    <span class="nav-icon">💬</span> Dashboard
+                </button>
+                <button class="nav-item" id="newChatBtn">
+                    <span class="nav-icon">✨</span> New Conversation
+                </button>
+            </nav>
+
+            <div class="sidebar-section">
+                <h3 class="section-title">FAQ Categories</h3>
+                <div class="category-list" id="categoryList">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="nav-item" id="aboutBtn">
+                    <span class="nav-icon">ℹ️</span> About Project
+                </button>
+                <p class="version-text">QueryMate AI v1.0 · Demo</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="topbar">
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+                <div class="topbar-title">
+                    <h1>QueryMate AI</h1>
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span>Online</span>
+                    </div>
+                </div>
+                <button class="clear-btn" id="clearChatBtn" title="Clear conversation">Clear Chat</button>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-container" id="chatContainer">
+                <!-- Welcome Screen -->
+                <div class="welcome-screen" id="welcomeScreen">
+                    <div class="welcome-avatar">
+                        <img src="{{ url_for('static', filename='images/logo.svg') }}" alt="AI">
+                    </div>
+                    <h2>Hello! I'm QueryMate AI</h2>
+                    <p class="welcome-desc">
+                        Your intelligent shopping assistant. Ask me anything about orders, 
+                        delivery, returns, payments, discounts, and more.
+                    </p>
+                    <div class="suggested-grid" id="suggestedGrid">
+                        <button class="suggestion-card" data-q="How can I track my order?">
+                            <span class="sug-icon">📦</span>
+                            <span>How can I track my order?</span>
+                        </button>
+                        <button class="suggestion-card" data-q="What is your return policy?">
+                            <span class="sug-icon">🔄</span>
+                            <span>What is your return policy?</span>
+                        </button>
+                        <button class="suggestion-card" data-q="How long does a refund take?">
+                            <span class="sug-icon">💰</span>
+                            <span>How long does a refund take?</span>
+                        </button>
+                        <button class="suggestion-card" data-q="How can I cancel my order?">
+                            <span class="sug-icon">❌</span>
+                            <span>How can I cancel my order?</span>
+                        </button>
+                        <button class="suggestion-card" data-q="What payment methods are supported?">
+                            <span class="sug-icon">💳</span>
+                            <span>What payment methods are supported?</span>
+                        </button>
+                        <button class="suggestion-card" data-q="How do I apply a coupon code?">
+                            <span class="sug-icon">🏷️</span>
+                            <span>How do I apply a coupon code?</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Messages -->
+                <div class="messages" id="messages"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="userInput" 
+                        placeholder="Ask about orders, returns, payments..." 
+                        autocomplete="off"
+                        maxlength="500"
+                    >
+                    <button id="sendBtn" class="send-btn" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <p class="input-hint">Press Enter to send · Demo project – answers based on FAQ knowledge base</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- About Modal -->
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>About QueryMate AI</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>QueryMate AI</strong> is an intelligent customer support chatbot designed for online shopping websites.</p>
+                <p>It uses Natural Language Processing (NLP), TF-IDF vectorization, cosine similarity, and optional sentence embeddings to understand customer questions and retrieve relevant answers from a structured FAQ knowledge base.</p>
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Natural language understanding</li>
+                    <li>Semantic FAQ matching</li>
+                    <li>100+ realistic shopping FAQs</li>
+                    <li>Intent detection (greetings, thanks, FAQ)</li>
+                    <li>Confidence scoring & related suggestions</li>
+                    <li>Professional responsive interface</li>
+                </ul>
+                <h3>Technology Stack</h3>
+                <p>Python · Flask · Scikit-learn · NLTK · HTML5 · CSS3 · JavaScript</p>
+                <p class="demo-note">This is a college demonstration project. Answers are based on sample policies and do not access real customer data or orders.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

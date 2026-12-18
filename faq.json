@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "ORD001",
+    "category": "Orders",
+    "question": "How do I place an order?",
+    "answer": "To place an order on our demo shopping platform: 1) Browse or search for products. 2) Click 'Add to Cart' on the items you want. 3) Go to your Cart and review the items. 4) Click 'Proceed to Checkout'. 5) Enter your shipping address and select a payment method. 6) Review the order summary and click 'Place Order'. You will receive an order confirmation email with your Order ID. Note: This is a demonstration policy for the QueryMate AI project.",
+    "keywords": [
+      "place order",
+      "buy",
+      "purchase",
+      "checkout",
+      "order now",
+      "how to order"
+    ],
+    "alternatives": [
+      "How can I buy a product?",
+      "What are the steps to place an order?",
+      "How do I purchase items?",
+      "Can you guide me to place an order?"
+    ],
+    "intent": "place_order"
+  },
+  {
+    "id": "ORD002",
+    "category": "Orders",
+    "question": "How can I track my order?",
+    "answer": "To track your order: 1) Log in to your account. 2) Go to 'My Orders' section. 3) Find your order and click 'Track Order'. 4) You will see real-time status updates and estimated delivery date. Alternatively, use the tracking link sent in your order confirmation email or SMS. Tracking usually becomes available within 24 hours of order placement. This is a demonstration feature for QueryMate AI.",
+    "keywords": [
+      "track order",
+      "order status",
+      "where is my order",
+      "tracking",
+      "package location"
+    ],
+    "alternatives": [
+      "Where is my order?",
+      "Can you tell me the delivery status?",
+      "How can I track my package?",
+      "My order has not arrived. What should I do?",
+      "Check order tracking",
+      "Where is my package?"
+    ],
+    "intent": "track_order"
+  },
+  {
+    "id": "ORD003",
+    "category": "Orders",
+    "question": "How do I check my order status?",
+    "answer": "You can check your order status by logging into your account and visiting the 'My Orders' page. Each order shows one of these statuses: Pending (payment processing), Confirmed (order accepted), Packed (ready for shipping), Shipped (in transit), Out for Delivery, or Delivered. You can also use the Order ID provided in your confirmation email to track status without logging in. Demonstration policy only.",
+    "keywords": [
+      "order status",
+      "check status",
+      "order progress",
+      "current status"
+    ],
+    "alternatives": [
+      "What is the status of my order?",
+      "How to know if my order is confirmed?",
+      "Is my order processed?"
+    ],
+    "intent": "check_order_status"
+  },
+  {
+    "id": "ORD004",
+    "category": "Orders",
+    "question": "How can I cancel my order?",
+    "answer": "You can cancel an order only if it has not yet been shipped. Go to 'My Orders', select the order, and click 'Cancel Order'. Provide a reason for cancellation. If the order is already shipped, you will need to refuse delivery or initiate a return after receiving it. Cancellation requests are usually processed within a few hours. Refunds for cancelled orders (if paid) are initiated within 3-5 business days. This is a sample policy for demonstration purposes.",
+    "keywords": [
+      "cancel order",
+      "order cancellation",
+      "stop order",
+      "cancel purchase"
+    ],
+    "alternatives": [
+      "I want to cancel my order",
+      "Can I cancel an order after placing it?",
+      "How to stop my order?",
+      "Cancel my recent order"
+    ],
+    "intent": "cancel_order"
+  },
+  {
+    "id": "ORD005",
+    "category": "Orders",
+    "question": "Can I modify my order after placing it?",
+    "answer": "Order modifications (changing items, quantity, or address) are possible only before the order is packed and shipped. Contact customer support immediately with your Order ID if you need changes. Once the order status shows 'Shipped', modifications are not possible and you may need to request a return or exchange after delivery. Address changes after shipping may incur additional charges. Demonstration policy.",
+    "keywords": [
+      "modify order",
+      "change order",
+      "edit order",
+      "update order",
+      "change items"
+    ],
+    "alternatives": [
+      "Can I change items in my order?",
+      "How to update my order?",
+      "I want to add more items to my order"
+    ],
+    "intent": "modify_order"
+  },
+  {
+    "id": "ORD006",
+    "category": "Orders",
+    "question": "How do I reorder a previous purchase?",
+    "answer": "To reorder a previous purchase: 1) Log in and go to 'My Orders'. 2) Find the past order. 3) Click 'Buy Again' or 'Reorder'. This will add the same items to your cart at current prices. Review availability and any price changes before checkout. Note that some items may be out of stock. This is a demonstration feature.",
+    "keywords": [
+      "reorder",
+      "buy again",
+      "previous order",
+      "repeat order"
+    ],
+    "alternatives": [
+      "How can I buy the same product again?",
+      "Reorder my last purchase"
+    ],
+    "intent": "reorder"
+  },
+  {
+    "id": "ORD007",
+    "category": "Orders",
+    "question": "How can I view my order history?",
+    "answer": "To view your complete order history, log in to your account and navigate to 'My Orders'. You can filter orders by date range, status (Delivered, Cancelled, etc.), or search by Order ID. Order history includes invoices, tracking details, and the option to download invoices or initiate returns for eligible orders. Demonstration data only.",
+    "keywords": [
+      "order history",
+      "past orders",
+      "previous purchases",
+      "my orders"
+    ],
+    "alternatives": [
+      "Where can I see my past orders?",
+      "Show me my order history"
+    ],
+    "intent": "order_history"
+  },
+  {
+    "id": "ORD008",
+    "category": "Orders",
+    "question": "Why is my order still pending?",
+    "answer": "An order may remain in 'Pending' status for several reasons: payment is still being verified, high system load, incomplete address details, or the payment method requires additional confirmation (e.g., OTP). Pending orders are usually confirmed within 30-60 minutes. If your order stays pending for more than 2 hours, please check your payment status or contact support with your Order ID. This is a sample explanation.",
+    "keywords": [
+      "order pending",
+      "pending status",
+      "why pending",
+      "order not confirmed"
+    ],
+    "alternatives": [
+      "My order is stuck in pending",
+      "Why hasn't my order been confirmed?"
+    ],
+    "intent": "pending_order"
+  },
+  {
+    "id": "ORD009",
+    "category": "Orders",
+    "question": "Why was my order cancelled?",
+    "answer": "Orders may be cancelled due to: payment failure, incomplete or invalid shipping address, item becoming out of stock, suspected fraudulent activity, or customer-requested cancellation. You will receive an email notification explaining the reason. If payment was deducted, a refund will be initiated automatically within 5-7 business days. Contact support if you believe the cancellation was in error. Demonstration policy.",
+    "keywords": [
+      "order cancelled",
+      "why cancelled",
+      "cancellation reason"
+    ],
+    "alternatives": [
+      "My order got cancelled automatically",
+      "Why did you cancel my order?"
+    ],
+    "intent": "order_cancelled"
+  },
+  {
+    "id": "ORD010",
+    "category": "Orders",
+    "question": "Can I order multiple products together?",
+    "answer": "Yes, you can add multiple products from different categories to your cart and place a single order. All items will be shipped together when possible, or in multiple packages if required by warehouse locations. You pay shipping once (or as per cart total rules). Use the cart to review all items before checkout. Demonstration feature.",
+    "keywords": [
+      "multiple products",
+      "order together",
+      "combine orders",
+      "multiple items"
+    ],
+    "alternatives": [
+      "Can I buy different products in one order?",
+      "How to order many items at once?"
+    ],
+    "intent": "multiple_products"
+  },
+  {
+    "id": "SHP001",
+    "category": "Shipping and Delivery",
+    "question": "What is the expected delivery time?",
+    "answer": "Standard delivery typically takes 3-7 business days depending on your location. Metro cities usually receive orders in 2-4 days, while remote areas may take 5-8 days. Express delivery (if available) can deliver within 1-2 business days. Exact estimates are shown at checkout and on the tracking page. These are sample timelines for the QueryMate AI demonstration project.",
+    "keywords": [
+      "delivery time",
+      "how long",
+      "expected delivery",
+      "shipping time",
+      "when will I receive"
+    ],
+    "alternatives": [
+      "How long does delivery take?",
+      "When will my order arrive?",
+      "What is the shipping duration?"
+    ],
+    "intent": "delivery_time"
+  },
+  {
+    "id": "SHP002",
+    "category": "Shipping and Delivery",
+    "question": "What should I do if my delivery is delayed?",
+    "answer": "If your order is delayed beyond the estimated delivery date: 1) Check the tracking page for updated status. 2) Wait 24 hours as minor delays are common. 3) Contact customer support with your Order ID if the delay exceeds 2 days past the estimate. We will investigate and provide an updated timeline or offer alternatives where possible. Demonstration support process.",
+    "keywords": [
+      "delayed delivery",
+      "late delivery",
+      "order late",
+      "not delivered on time"
+    ],
+    "alternatives": [
+      "My order is delayed",
+      "Delivery is taking longer than expected",
+      "Package not arriving on time"
+    ],
+    "intent": "delayed_delivery"
+  },
+  {
+    "id": "SHP003",
+    "category": "Shipping and Delivery",
+    "question": "Can I change my delivery address after ordering?",
+    "answer": "You can request a delivery address change only before the order is shipped. Go to 'My Orders', select the order, and choose 'Change Address' if the option is available, or contact support immediately with the new address and Order ID. Once shipped, address changes are usually not possible. Additional charges may apply in some cases. Sample policy for demonstration.",
+    "keywords": [
+      "change address",
+      "update delivery address",
+      "wrong address",
+      "modify shipping address"
+    ],
+    "alternatives": [
+      "I entered the wrong address",
+      "How to update shipping address?",
+      "Can I change delivery location?"
+    ],
+    "intent": "change_address"
+  },
+  {
+    "id": "SHP004",
+    "category": "Shipping and Delivery",
+    "question": "Do you offer international delivery?",
+    "answer": "In this demonstration project, international delivery is shown as available to select countries. Shipping times and charges vary significantly by destination. Customs duties and import taxes (if any) are the responsibility of the customer. Real international shipping policies would be defined by the actual store. For this demo, assume limited international support.",
+    "keywords": [
+      "international delivery",
+      "ship abroad",
+      "overseas shipping",
+      "foreign delivery"
+    ],
+    "alternatives": [
+      "Can you deliver outside the country?",
+      "Do you ship internationally?"
+    ],
+    "intent": "international_delivery"
+  },
+  {
+    "id": "SHP005",
+    "category": "Shipping and Delivery",
+    "question": "What happens if I miss the delivery?",
+    "answer": "If you miss a delivery attempt, the courier usually leaves a notice and attempts redelivery the next business day (up to 2-3 attempts). You can also contact the courier using the tracking number to schedule a convenient time or pick up from a nearby hub. After maximum attempts, the package may be returned to the seller. Contact support for assistance. Demonstration process.",
+    "keywords": [
+      "missed delivery",
+      "not at home",
+      "failed delivery",
+      "redelivery"
+    ],
+    "alternatives": [
+      "I was not home when delivery came",
+      "What if I miss the courier?",
+      "How to reschedule delivery?"
+    ],
+    "intent": "missed_delivery"
+  },
+  {
+    "id": "SHP006",
+    "category": "Shipping and Delivery",
+    "question": "Are there any delivery charges?",
+    "answer": "Delivery charges depend on order value, weight, and location. Orders above a certain amount (e.g., ₹499 in this demo) often qualify for free standard shipping. Express and same-day options have additional fees shown at checkout. Remote locations may attract higher shipping costs. Exact charges are calculated and displayed before you confirm the order. Sample pricing for demonstration.",
+    "keywords": [
+      "delivery charges",
+      "shipping cost",
+      "shipping fees",
+      "free delivery"
+    ],
+    "alternatives": [
+      "Is shipping free?",
+      "How much is delivery charge?",
+      "Do I have to pay for shipping?"
+    ],
+    "intent": "delivery_charges"
+  },
+  {
+    "id": "SHP007",
+    "category": "Shipping and Delivery",
+    "question": "Do you offer same-day delivery?",
+    "answer": "Same-day delivery is available in selected metro cities for orders placed before a cutoff time (typically 12 PM or 2 PM) and for eligible products. Additional charges apply. Availability is shown at checkout based on your pincode. Not all products or locations support same-day delivery. This is a demonstration capability.",
+    "keywords": [
+      "same day delivery",
+      "today delivery",
+      "express same day"
+    ],
+    "alternatives": [
+      "Can I get my order today?",
+      "Is same day shipping available?"
+    ],
+    "intent": "same_day_delivery"
+  },
+  {
+    "id": "SHP008",
+    "category": "Shipping and Delivery",
+    "question": "What is express delivery?",
+    "answer": "Express delivery prioritizes your order for faster shipping, typically delivering within 1-2 business days in major cities. It costs more than standard shipping. You can select Express at checkout if available for your location and products. Tracking updates more frequently for express orders. Demonstration service description.",
+    "keywords": [
+      "express delivery",
+      "fast delivery",
+      "priority shipping",
+      "quick delivery"
+    ],
+    "alternatives": [
+      "How does express shipping work?",
+      "What is the difference between standard and express?"
+    ],
+    "intent": "express_delivery"
+  },
+  {
+    "id": "SHP009",
+    "category": "Shipping and Delivery",
+    "question": "Why is my tracking information not updating?",
+    "answer": "Tracking information may take 12-48 hours to start updating after the order is shipped, especially during weekends or high-volume periods. The package may still be at the origin warehouse. If tracking shows no movement for more than 3 days after the 'Shipped' status, contact customer support with your Order ID and tracking number. Sample guidance only.",
+    "keywords": [
+      "tracking not updating",
+      "no tracking update",
+      "tracking stuck",
+      "tracking not working"
+    ],
+    "alternatives": [
+      "Tracking status is not changing",
+      "My tracking number shows no information"
+    ],
+    "intent": "tracking_not_updating"
+  },
+  {
+    "id": "SHP010",
+    "category": "Shipping and Delivery",
+    "question": "What happens if a delivery attempt fails?",
+    "answer": "When a delivery attempt fails (customer unavailable, incorrect address, etc.), the courier notes the reason and usually schedules another attempt. You may receive an SMS or call. After 2-3 failed attempts, the package is typically returned to the seller and a refund process begins (minus any non-refundable charges if applicable). Contact support promptly to arrange successful delivery. Demonstration policy.",
+    "keywords": [
+      "delivery attempt failed",
+      "failed delivery",
+      "delivery unsuccessful"
+    ],
+    "alternatives": [
+      "Courier could not deliver my package",
+      "Delivery failed what next?"
+    ],
+    "intent": "delivery_attempt_failed"
+  },
+  {
+    "id": "RET001",
+    "category": "Returns and Refunds",
+    "question": "What is your return policy?",
+    "answer": "Most products can be returned within 7-15 days of delivery if they are unused, in original packaging, and with tags attached (exact window depends on category). Some items like personal care, innerwear, or perishables may be non-returnable. Initiate a return from 'My Orders' > select order > 'Return'. Once approved, a pickup will be scheduled. This is a sample return policy for the QueryMate AI demonstration project.",
+    "keywords": [
+      "return policy",
+      "returns",
+      "can I return",
+      "return window"
+    ],
+    "alternatives": [
+      "How long do I have to return an item?",
+      "What is the return period?",
+      "Are returns allowed?"
+    ],
+    "intent": "return_policy"
+  },
+  {
+    "id": "RET002",
+    "category": "Returns and Refunds",
+    "question": "How do I return a product?",
+    "answer": "To return a product: 1) Log in and go to 'My Orders'. 2) Select the delivered order and click 'Return'. 3) Choose the item(s), select a reason, and provide details/photos if requested. 4) Submit the return request. 5) Once approved, schedule a pickup or drop-off. Keep the product in original condition. Refund is processed after quality check. Demonstration process.",
+    "keywords": [
+      "how to return",
+      "return process",
+      "initiate return",
+      "return item"
+    ],
+    "alternatives": [
+      "Steps to return a product",
+      "I want to return my order",
+      "How can I send the product back?"
+    ],
+    "intent": "return_process"
+  },
+  {
+    "id": "RET003",
+    "category": "Returns and Refunds",
+    "question": "How does the exchange process work?",
+    "answer": "For exchanges (size/color issues): Initiate a return and select 'Exchange' if available for that product. Choose the preferred variant. Once the original item is received and verified, the replacement will be shipped. Exchange availability depends on stock. Some categories support direct size exchange. Sample process for demonstration.",
+    "keywords": [
+      "exchange",
+      "exchange process",
+      "size exchange",
+      "replace with different size"
+    ],
+    "alternatives": [
+      "Can I exchange for a different size?",
+      "How to exchange a product?"
+    ],
+    "intent": "exchange_process"
+  },
+  {
+    "id": "RET004",
+    "category": "Returns and Refunds",
+    "question": "What should I do if I received a damaged product?",
+    "answer": "If you receive a damaged product: 1) Do not use it. 2) Take clear photos of the damage and packaging. 3) Go to 'My Orders' and raise a return/replacement request selecting 'Damaged product' as the reason. 4) Upload photos. Support will review and usually approve a free replacement or full refund. Report within 48 hours of delivery for best results. Demonstration handling process.",
+    "keywords": [
+      "damaged product",
+      "broken item",
+      "defective",
+      "received damaged"
+    ],
+    "alternatives": [
+      "My product arrived broken",
+      "Item is damaged what should I do?",
+      "Received a defective product"
+    ],
+    "intent": "damaged_product"
+  },
+  {
+    "id": "RET005",
+    "category": "Returns and Refunds",
+    "question": "What if I received the wrong product?",
+    "answer": "If you received a wrong product: Raise a return request immediately selecting 'Wrong product received'. Provide photos of the item and the packaging label. We will arrange a free return pickup and ship the correct item or process a full refund. Please report within 48-72 hours. Sample resolution process for this demo project.",
+    "keywords": [
+      "wrong product",
+      "incorrect item",
+      "received wrong",
+      "wrong item delivered"
+    ],
+    "alternatives": [
+      "I got the wrong product",
+      "They sent me a different item",
+      "Incorrect product received"
+    ],
+    "intent": "wrong_product"
+  },
+  {
+    "id": "RET006",
+    "category": "Returns and Refunds",
+    "question": "What should I do if an item is missing from my order?",
+    "answer": "If an item is missing: Check the packaging thoroughly and the invoice. Then raise a support ticket or return request selecting 'Missing item'. Provide Order ID and list of missing products. Support will verify warehouse packing records and arrange to ship the missing item or refund its value. Report as soon as possible. Demonstration process.",
+    "keywords": [
+      "missing item",
+      "item missing",
+      "incomplete order",
+      "product not received"
+    ],
+    "alternatives": [
+      "One product is missing from my order",
+      "I did not receive all items",
+      "Package is incomplete"
+    ],
+    "intent": "missing_item"
+  },
+  {
+    "id": "RET007",
+    "category": "Returns and Refunds",
+    "question": "How long does a refund take?",
+    "answer": "After a return is approved and the product is received and quality-checked (usually 2-4 business days after pickup), the refund is initiated. Refunds typically appear in your original payment method within 5-7 business days for cards/UPI and may take longer for some banks. You will receive an email confirmation when the refund is processed. Sample timelines for demonstration.",
+    "keywords": [
+      "refund time",
+      "how long refund",
+      "refund processing",
+      "when will I get refund"
+    ],
+    "alternatives": [
+      "How many days for refund?",
+      "When will my money be returned?",
+      "Refund status timeline"
+    ],
+    "intent": "refund_time"
+  },
+  {
+    "id": "RET008",
+    "category": "Returns and Refunds",
+    "question": "How can I check my refund status?",
+    "answer": "To check refund status: Log in > My Orders > select the relevant order/return > view Refund Status. Statuses include: Return Requested, Pickup Scheduled, Product Received, Quality Check, Refund Initiated, Refund Completed. You can also check your bank/UPI statement. Contact support with Order ID if the refund is delayed beyond the expected timeline. Demonstration feature.",
+    "keywords": [
+      "refund status",
+      "check refund",
+      "where is my refund",
+      "refund tracking"
+    ],
+    "alternatives": [
+      "Has my refund been processed?",
+      "Track my refund",
+      "Refund not received yet"
+    ],
+    "intent": "refund_status"
+  },
+  {
+    "id": "RET009",
+    "category": "Returns and Refunds",
+    "question": "How does return pickup work?",
+    "answer": "After your return request is approved, you can schedule a convenient pickup slot. A courier will visit the provided address to collect the package. Keep the product in original packaging with all tags and accessories. Hand over the item and obtain an acknowledgment if provided. Self-drop at a nearby center may also be an option in some cities. Sample process.",
+    "keywords": [
+      "return pickup",
+      "pickup for return",
+      "courier pickup",
+      "schedule pickup"
+    ],
+    "alternatives": [
+      "Will someone come to collect the return?",
+      "How is the return product collected?"
+    ],
+    "intent": "return_pickup"
+  },
+  {
+    "id": "RET010",
+    "category": "Returns and Refunds",
+    "question": "Why was my return request rejected?",
+    "answer": "Return requests may be rejected if: the return window has expired, the product is used/damaged by customer, original packaging/tags are missing, the item is in the non-returnable category, or insufficient evidence is provided for claims like 'damaged' or 'wrong item'. You will receive a reason via email/app. You may appeal by contacting support with additional details. Demonstration policy.",
+    "keywords": [
+      "return rejected",
+      "return request denied",
+      "why return cancelled"
+    ],
+    "alternatives": [
+      "My return was not approved",
+      "Why did you reject my return?"
+    ],
+    "intent": "return_rejected"
+  },
+  {
+    "id": "RET011",
+    "category": "Returns and Refunds",
+    "question": "Do products come with warranty?",
+    "answer": "Many electronics and appliances include a manufacturer warranty (typically 6-24 months). Warranty details are mentioned on the product page and in the package. To claim warranty, keep the invoice and contact the brand's service center or raise a request through our support. Warranty usually does not cover physical damage or misuse. Sample information for this demo.",
+    "keywords": [
+      "warranty",
+      "product warranty",
+      "guarantee",
+      "service center"
+    ],
+    "alternatives": [
+      "Is there warranty on products?",
+      "How to claim warranty?"
+    ],
+    "intent": "product_warranty"
+  },
+  {
+    "id": "RET012",
+    "category": "Returns and Refunds",
+    "question": "Which products are non-returnable?",
+    "answer": "Typically non-returnable items include: personal care and hygiene products, innerwear, swimwear, perishable goods, customized/personalized products, digital downloads, and items marked as non-returnable on the product page. Always check the return eligibility on the product page before purchasing. This is a demonstration list of common non-returnable categories.",
+    "keywords": [
+      "non returnable",
+      "cannot return",
+      "no return products",
+      "return not allowed"
+    ],
+    "alternatives": [
+      "Which items cannot be returned?",
+      "Are all products returnable?"
+    ],
+    "intent": "non_returnable"
+  },
+  {
+    "id": "PAY001",
+    "category": "Payments",
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept multiple payment methods for demonstration: UPI (Google Pay, PhonePe, Paytm, etc.), Credit Cards, Debit Cards, Net Banking, Cash on Delivery (COD) where available, and popular wallets. Availability of COD depends on your location and order value. All online payments are processed through secure gateways. Sample payment options for QueryMate AI.",
+    "keywords": [
+      "payment methods",
+      "how to pay",
+      "accepted payments",
+      "payment options"
+    ],
+    "alternatives": [
+      "What payment options are available?",
+      "Can I pay with UPI?",
+      "Do you accept credit cards?"
+    ],
+    "intent": "payment_methods"
+  },
+  {
+    "id": "PAY002",
+    "category": "Payments",
+    "question": "How do I pay using UPI?",
+    "answer": "To pay with UPI: At checkout, select UPI as the payment method. Enter your UPI ID or choose a UPI app. You will be redirected or receive a collect request in your UPI app. Approve the payment with your UPI PIN. Once successful, the order is confirmed. UPI is one of the fastest and most secure methods. Demonstration flow.",
+    "keywords": [
+      "UPI payment",
+      "pay with UPI",
+      "Google Pay",
+      "PhonePe",
+      "Paytm"
+    ],
+    "alternatives": [
+      "Can I use Google Pay?",
+      "How does UPI payment work?"
+    ],
+    "intent": "upi_payment"
+  },
+  {
+    "id": "PAY003",
+    "category": "Payments",
+    "question": "Is Cash on Delivery available?",
+    "answer": "Cash on Delivery (COD) is available in many locations for eligible orders up to a certain value limit. Select COD at checkout if the option appears for your address. Have the exact amount ready for the delivery executive. Some products or high-value orders may not support COD. Additional COD handling fees may apply in this demo scenario.",
+    "keywords": [
+      "cash on delivery",
+      "COD",
+      "pay on delivery",
+      "cash payment"
+    ],
+    "alternatives": [
+      "Can I pay when the product arrives?",
+      "Is COD available in my area?"
+    ],
+    "intent": "cod_payment"
+  },
+  {
+    "id": "PAY004",
+    "category": "Payments",
+    "question": "What should I do if my payment failed?",
+    "answer": "If a payment fails: 1) Check if any amount was deducted from your account. 2) If deducted but order not placed, the amount is usually auto-refunded within 3-7 business days. 3) You can retry the payment or choose another method. 4) Ensure stable internet and correct card/UPI details. Contact your bank or support if the issue persists. Sample guidance.",
+    "keywords": [
+      "payment failed",
+      "transaction failed",
+      "payment unsuccessful",
+      "payment error"
+    ],
+    "alternatives": [
+      "My payment did not go through",
+      "Transaction failed what to do?",
+      "Payment declined"
+    ],
+    "intent": "payment_failed"
+  },
+  {
+    "id": "PAY005",
+    "category": "Payments",
+    "question": "Money was deducted but order was not placed. What should I do?",
+    "answer": "This can happen due to temporary gateway issues. The deducted amount is typically reversed automatically by the payment gateway or bank within 3-7 working days. Check your bank statement or UPI history. If the amount is not refunded after 7 days, contact support with the transaction ID, Order ID (if any), and payment screenshot. We will help escalate with the payment partner. Demonstration support process.",
+    "keywords": [
+      "money deducted",
+      "amount deducted no order",
+      "payment successful order failed",
+      "double deduction"
+    ],
+    "alternatives": [
+      "Payment taken but no order confirmation",
+      "Amount debited but order not created"
+    ],
+    "intent": "money_deducted_no_order"
+  },
+  {
+    "id": "PAY006",
+    "category": "Payments",
+    "question": "Why is my payment still pending?",
+    "answer": "A payment may stay pending if the bank or UPI app has not yet confirmed the transaction, or if additional authentication (OTP/3D Secure) is incomplete. Pending payments usually resolve within a few minutes to a few hours. Do not retry immediately as it may cause multiple deductions. Wait and check status, or contact your bank. Sample explanation.",
+    "keywords": [
+      "payment pending",
+      "pending transaction",
+      "payment not confirmed"
+    ],
+    "alternatives": [
+      "My payment is stuck in pending",
+      "Why is payment not completed?"
+    ],
+    "intent": "payment_pending"
+  },
+  {
+    "id": "PAY007",
+    "category": "Payments",
+    "question": "How do I get payment confirmation?",
+    "answer": "After a successful payment you will receive: 1) An on-screen success message with Order ID. 2) A confirmation email. 3) An SMS/notification. You can also check 'My Orders' for the confirmed order. Keep the Order ID and transaction reference for future reference. Demonstration confirmation flow.",
+    "keywords": [
+      "payment confirmation",
+      "order confirmation",
+      "payment receipt"
+    ],
+    "alternatives": [
+      "Where is my payment confirmation?",
+      "Did my payment go through?"
+    ],
+    "intent": "payment_confirmation"
+  },
+  {
+    "id": "PAY008",
+    "category": "Payments",
+    "question": "Is my payment information secure?",
+    "answer": "Yes. In a real system, payments are processed through PCI-DSS compliant gateways. We do not store full card details on our servers. UPI and net banking use bank-grade security. Always ensure you are on the official website (look for HTTPS). Never share OTPs or UPI PINs with anyone. This is standard security guidance presented for the demonstration project.",
+    "keywords": [
+      "payment security",
+      "is payment safe",
+      "card security",
+      "secure payment"
+    ],
+    "alternatives": [
+      "Are my card details safe?",
+      "Is it safe to pay online here?"
+    ],
+    "intent": "payment_security"
+  },
+  {
+    "id": "PAY009",
+    "category": "Payments",
+    "question": "Can I use multiple payment methods for one order?",
+    "answer": "Currently, a single payment method is used per order in this demonstration system. Partial payments via gift cards or store credit combined with another method may be supported depending on implementation. For this project, assume one primary payment method per transaction. Check at checkout for available options.",
+    "keywords": [
+      "multiple payment methods",
+      "split payment",
+      "part payment"
+    ],
+    "alternatives": [
+      "Can I pay partly by card and partly by UPI?",
+      "Split payment options"
+    ],
+    "intent": "multiple_payments"
+  },
+  {
+    "id": "PAY010",
+    "category": "Payments",
+    "question": "How do debit and credit card payments work?",
+    "answer": "Select Credit/Debit Card at checkout, enter card number, expiry, CVV, and name. Complete 3D Secure / OTP verification from your bank. Once authenticated, the payment is processed and order confirmed. International cards may have additional verification. Always complete the authentication step. Sample card payment flow for the demo.",
+    "keywords": [
+      "credit card",
+      "debit card",
+      "card payment",
+      "pay by card"
+    ],
+    "alternatives": [
+      "How to pay with credit card?",
+      "Can I use my debit card?"
+    ],
+    "intent": "card_payment"
+  },
+  {
+    "id": "DIS001",
+    "category": "Discounts and Offers",
+    "question": "How do I apply a coupon code?",
+    "answer": "To apply a coupon: 1) Add items to cart and proceed to checkout. 2) Look for the 'Apply Coupon' or 'Promo Code' field. 3) Enter the coupon code exactly (case-sensitive in many systems). 4) Click Apply. The discount will be reflected in the order summary if the coupon is valid and conditions are met. Remove the code if you want to try another. Demonstration feature.",
+    "keywords": [
+      "apply coupon",
+      "coupon code",
+      "promo code",
+      "discount code"
+    ],
+    "alternatives": [
+      "How to use a coupon?",
+      "Where do I enter promo code?",
+      "Apply discount code"
+    ],
+    "intent": "apply_coupon"
+  },
+  {
+    "id": "DIS002",
+    "category": "Discounts and Offers",
+    "question": "Why is my coupon invalid?",
+    "answer": "A coupon may be invalid because: it has expired, minimum order value is not met, it is not applicable to the products in your cart, it has already been used (single-use), it is restricted to new users only, or there is a typo in the code. Check the coupon terms and try a different code or remove restricted items. Sample reasons for this demo.",
+    "keywords": [
+      "invalid coupon",
+      "coupon not working",
+      "coupon expired",
+      "promo code invalid"
+    ],
+    "alternatives": [
+      "My coupon code is not applying",
+      "Why is the discount code rejected?"
+    ],
+    "intent": "invalid_coupon"
+  },
+  {
+    "id": "DIS003",
+    "category": "Discounts and Offers",
+    "question": "Are there any current promotional offers?",
+    "answer": "Promotional offers vary and are displayed on the homepage, product pages, and at checkout. Common demos include first-order discounts, festival sales, bank offers, and category-specific deals. Check the 'Offers' section or banners for the latest. Offers are subject to terms and availability. This is placeholder information for the QueryMate AI project.",
+    "keywords": [
+      "promotional offers",
+      "current deals",
+      "discounts available",
+      "sales"
+    ],
+    "alternatives": [
+      "What offers are available now?",
+      "Any ongoing discounts?",
+      "Current promotions"
+    ],
+    "intent": "promotional_offers"
+  },
+  {
+    "id": "DIS004",
+    "category": "Discounts and Offers",
+    "question": "Who is eligible for discounts?",
+    "answer": "Discount eligibility depends on the specific offer: new users, minimum cart value, specific categories, payment methods, or membership tiers. Always read the terms of each coupon or offer. Some discounts cannot be combined. Eligibility is checked automatically when you apply the code or at checkout. Sample eligibility rules for demonstration.",
+    "keywords": [
+      "discount eligibility",
+      "who can use coupon",
+      "offer conditions"
+    ],
+    "alternatives": [
+      "Am I eligible for this discount?",
+      "What are the conditions for the offer?"
+    ],
+    "intent": "discount_eligibility"
+  },
+  {
+    "id": "DIS005",
+    "category": "Discounts and Offers",
+    "question": "Is there a first-order discount?",
+    "answer": "Many platforms offer a welcome discount for first-time customers (e.g., 10% off or a flat amount). Look for a 'First Order' or 'New User' coupon on the homepage or during registration. The coupon is usually single-use and may have a minimum order value. Check terms carefully. Demonstration first-order offer concept.",
+    "keywords": [
+      "first order discount",
+      "new user offer",
+      "welcome discount",
+      "first purchase"
+    ],
+    "alternatives": [
+      "Do new customers get a discount?",
+      "Is there a signup coupon?"
+    ],
+    "intent": "first_order_discount"
+  },
+  {
+    "id": "DIS006",
+    "category": "Discounts and Offers",
+    "question": "Do you have festival discounts?",
+    "answer": "Festival and seasonal sales (Diwali, Christmas, New Year, Independence Day, etc.) often feature higher discounts, special coupons, and free shipping. These are time-limited and displayed prominently on the site. Check the offers section during festival periods. Sample information only for this project.",
+    "keywords": [
+      "festival discount",
+      "festival sale",
+      "seasonal offer",
+      "holiday discount"
+    ],
+    "alternatives": [
+      "Are there Diwali offers?",
+      "Christmas sale discounts"
+    ],
+    "intent": "festival_discounts"
+  },
+  {
+    "id": "DIS007",
+    "category": "Discounts and Offers",
+    "question": "How do cashback offers work?",
+    "answer": "Cashback offers credit a percentage or fixed amount back to your wallet, bank, or as store credit after a successful purchase (sometimes after the return window). Terms specify when cashback is credited and any minimum order requirements. Cashback may have an expiry date for usage. Read the specific offer T&Cs. Demonstration explanation.",
+    "keywords": [
+      "cashback",
+      "cashback offer",
+      "how cashback works"
+    ],
+    "alternatives": [
+      "When will I get cashback?",
+      "How is cashback credited?"
+    ],
+    "intent": "cashback"
+  },
+  {
+    "id": "DIS008",
+    "category": "Discounts and Offers",
+    "question": "What happens when a coupon expires?",
+    "answer": "Expired coupons cannot be applied. The system will show an 'expired' or 'invalid' message. Some platforms send reminders before expiry. Always check the validity period when you receive a coupon. You may look for currently active alternative offers. Sample behavior for the demo.",
+    "keywords": [
+      "coupon expired",
+      "promo code expired",
+      "offer validity"
+    ],
+    "alternatives": [
+      "My coupon has expired what now?",
+      "Can I use an old coupon?"
+    ],
+    "intent": "coupon_expiration"
+  },
+  {
+    "id": "DIS009",
+    "category": "Discounts and Offers",
+    "question": "Can I use multiple coupons on one order?",
+    "answer": "Most systems allow only one coupon code per order. Some may allow a coupon plus automatic bank offers or cashback. Combining multiple promo codes is usually not permitted. The checkout page will indicate if additional offers can be stacked. Demonstration rule: one primary coupon per order.",
+    "keywords": [
+      "multiple coupons",
+      "combine coupons",
+      "stack discounts"
+    ],
+    "alternatives": [
+      "Can I apply two coupon codes?",
+      "Is it possible to use more than one promo?"
+    ],
+    "intent": "multiple_coupons"
+  },
+  {
+    "id": "DIS010",
+    "category": "Discounts and Offers",
+    "question": "Why was the discount not applied to my order?",
+    "answer": "Possible reasons: coupon conditions not fully met (minimum value, excluded products, new-user only), coupon already used, expired, or a technical glitch. Remove and re-apply the code, ensure cart meets criteria, or try logging out and back in. If still not working, contact support with the coupon code and cart details. Sample troubleshooting.",
+    "keywords": [
+      "discount not applied",
+      "coupon not working",
+      "offer not reflecting"
+    ],
+    "alternatives": [
+      "Discount is not showing in my cart",
+      "Why didn't I get the discount?"
+    ],
+    "intent": "discount_not_applied"
+  },
+  {
+    "id": "ACC001",
+    "category": "Accounts",
+    "question": "How do I register a new account?",
+    "answer": "To register: Click 'Sign Up' or 'Register'. Enter your name, email, mobile number, and create a password. Verify your email or mobile via OTP if required. Once verified, your account is ready. You can also sign up using Google or other social options if enabled. Keep your credentials secure. Demonstration registration flow.",
+    "keywords": [
+      "register",
+      "sign up",
+      "create account",
+      "new account"
+    ],
+    "alternatives": [
+      "How to create an account?",
+      "I want to sign up",
+      "Registration process"
+    ],
+    "intent": "registration"
+  },
+  {
+    "id": "ACC002",
+    "category": "Accounts",
+    "question": "How do I log in to my account?",
+    "answer": "Click 'Login' on the website or app. Enter your registered email/mobile and password. Alternatively use OTP login or social login if available. After successful authentication you will be taken to your account dashboard. Always log out from shared devices. Sample login process for the demo.",
+    "keywords": [
+      "login",
+      "sign in",
+      "log into account"
+    ],
+    "alternatives": [
+      "How to sign in?",
+      "I cannot log in"
+    ],
+    "intent": "login"
+  },
+  {
+    "id": "ACC003",
+    "category": "Accounts",
+    "question": "I forgot my password. How do I reset it?",
+    "answer": "Click 'Forgot Password' on the login page. Enter your registered email or mobile number. You will receive a reset link or OTP. Follow the instructions to create a new strong password. After resetting, log in with the new password. If you do not receive the email/OTP, check spam or try again after a few minutes. Demonstration reset flow.",
+    "keywords": [
+      "forgot password",
+      "reset password",
+      "change password",
+      "password recovery"
+    ],
+    "alternatives": [
+      "How to recover my password?",
+      "I cannot remember my password",
+      "Password reset link"
+    ],
+    "intent": "forgot_password"
+  },
+  {
+    "id": "ACC004",
+    "category": "Accounts",
+    "question": "How can I update my profile information?",
+    "answer": "Log in and go to 'My Account' or 'Profile'. Click 'Edit Profile'. You can update name, email, mobile number, gender, and other details. Some changes (especially email/mobile) may require OTP verification. Save the changes. Keep your contact details current for order updates. Sample profile management.",
+    "keywords": [
+      "update profile",
+      "edit profile",
+      "change profile details"
+    ],
+    "alternatives": [
+      "How to change my name on account?",
+      "Edit my account information"
+    ],
+    "intent": "update_profile"
+  },
+  {
+    "id": "ACC005",
+    "category": "Accounts",
+    "question": "How do I change my email address?",
+    "answer": "Go to Profile > Edit. Update the email field and save. You will typically need to verify the new email via a link or OTP. The old email may remain active until verification is complete. Ensure you have access to the new email. Demonstration process.",
+    "keywords": [
+      "change email",
+      "update email address",
+      "new email"
+    ],
+    "alternatives": [
+      "I want to use a different email",
+      "How to update registered email?"
+    ],
+    "intent": "change_email"
+  },
+  {
+    "id": "ACC006",
+    "category": "Accounts",
+    "question": "How can I change my mobile number?",
+    "answer": "In Profile settings, edit the mobile number field. Enter the new number and verify it with the OTP sent to that number. Some platforms require the old number OTP as well for security. After successful verification the new number is linked to your account. Sample flow for this project.",
+    "keywords": [
+      "change mobile",
+      "update phone number",
+      "new mobile number"
+    ],
+    "alternatives": [
+      "How to update my phone number?",
+      "Change registered mobile"
+    ],
+    "intent": "change_mobile"
+  },
+  {
+    "id": "ACC007",
+    "category": "Accounts",
+    "question": "How do I delete my account?",
+    "answer": "Account deletion is usually available under Profile > Account Settings > Delete Account. You may need to confirm via password or OTP. Note that deletion is often irreversible and may cancel pending orders or forfeit unused credits/coupons. Download any needed invoices before deleting. Contact support if the option is not visible. Demonstration policy.",
+    "keywords": [
+      "delete account",
+      "close account",
+      "remove account",
+      "deactivate account"
+    ],
+    "alternatives": [
+      "I want to permanently delete my account",
+      "How to close my account?"
+    ],
+    "intent": "delete_account"
+  },
+  {
+    "id": "ACC008",
+    "category": "Accounts",
+    "question": "Why is my account locked?",
+    "answer": "Accounts may be temporarily locked after multiple failed login attempts, suspicious activity detection, or security reviews. Wait for the lockout period (often 30 minutes to a few hours) or use the 'Forgot Password' flow. If the issue persists, contact customer support with your registered details for assistance. Sample security behavior.",
+    "keywords": [
+      "account locked",
+      "account blocked",
+      "cannot login locked"
+    ],
+    "alternatives": [
+      "My account is locked what to do?",
+      "Why am I locked out of my account?"
+    ],
+    "intent": "account_locked"
+  },
+  {
+    "id": "ACC009",
+    "category": "Accounts",
+    "question": "How can I keep my account secure?",
+    "answer": "Best practices: Use a strong unique password, enable two-factor authentication if available, never share OTPs or passwords, log out from shared devices, keep email and mobile updated, and be cautious of phishing emails/SMS. Review recent login activity if the platform provides it. These are general security recommendations for the demonstration project.",
+    "keywords": [
+      "account security",
+      "secure account",
+      "protect account",
+      "two factor"
+    ],
+    "alternatives": [
+      "How to make my account safer?",
+      "Security tips for my account"
+    ],
+    "intent": "account_security"
+  },
+  {
+    "id": "ACC010",
+    "category": "Accounts",
+    "question": "How do I reset my password from the account settings?",
+    "answer": "While logged in, go to Profile or Account Settings > Security or Password. Select 'Change Password'. Enter your current password and the new password twice. Save the changes. You may be logged out of other sessions for security. Use a strong password that you have not used elsewhere. Demonstration steps.",
+    "keywords": [
+      "change password",
+      "update password",
+      "reset password logged in"
+    ],
+    "alternatives": [
+      "How to change password after login?",
+      "Update my account password"
+    ],
+    "intent": "change_password"
+  },
+  {
+    "id": "SUP001",
+    "category": "Customer Support",
+    "question": "How can I contact customer support?",
+    "answer": "You can reach customer support through: 1) This chatbot for common questions. 2) Help Center / Support page on the website. 3) Email support (example: support@example.com). 4) Phone support during business hours. 5) In-app chat or ticket system. Have your Order ID ready for faster assistance. This is sample contact information for the QueryMate AI project.",
+    "keywords": [
+      "contact support",
+      "customer care",
+      "help desk",
+      "speak to agent",
+      "support number"
+    ],
+    "alternatives": [
+      "How to talk to customer care?",
+      "I need to contact support",
+      "Customer service contact"
+    ],
+    "intent": "contact_support"
+  },
+  {
+    "id": "SUP002",
+    "category": "Customer Support",
+    "question": "How do I register a complaint?",
+    "answer": "To register a complaint: Log in and go to Help & Support > Raise a Ticket or 'Contact Us'. Select the relevant category (Order, Payment, Return, etc.), describe the issue clearly, attach screenshots if helpful, and submit. You will receive a ticket number. Track progress in the Support section. Sample complaint process for demonstration.",
+    "keywords": [
+      "register complaint",
+      "raise complaint",
+      "file complaint",
+      "complaint ticket"
+    ],
+    "alternatives": [
+      "I want to complain about my order",
+      "How to file a complaint?"
+    ],
+    "intent": "register_complaint"
+  },
+  {
+    "id": "SUP003",
+    "category": "Customer Support",
+    "question": "How can I escalate an issue?",
+    "answer": "If your issue is not resolved satisfactorily: Reply to the existing ticket requesting escalation, or use the 'Escalate' option if available. You may also contact support again referencing the previous ticket number and clearly stating that you need higher-level assistance. Escalation is typically reviewed by a senior agent. Demonstration escalation path.",
+    "keywords": [
+      "escalate",
+      "escalation",
+      "higher authority",
+      "not resolved"
+    ],
+    "alternatives": [
+      "I want to escalate my complaint",
+      "My issue is not solved please escalate"
+    ],
+    "intent": "escalate_issue"
+  },
+  {
+    "id": "SUP004",
+    "category": "Customer Support",
+    "question": "How do I download my invoice?",
+    "answer": "To download an invoice: Go to 'My Orders', select the delivered or confirmed order, and click 'Download Invoice' or 'View Invoice'. A PDF will be generated. You can also find invoices in the order confirmation email. Keep invoices for warranty and tax purposes. Sample feature description.",
+    "keywords": [
+      "download invoice",
+      "get invoice",
+      "invoice pdf",
+      "tax invoice"
+    ],
+    "alternatives": [
+      "Where can I find my invoice?",
+      "How to get the bill for my order?"
+    ],
+    "intent": "download_invoice"
+  },
+  {
+    "id": "SUP005",
+    "category": "Customer Support",
+    "question": "Where can I read the privacy policy?",
+    "answer": "The Privacy Policy is available via a link in the website footer, usually labeled 'Privacy Policy' or 'Privacy'. It explains what data is collected, how it is used, stored, and shared, and your rights regarding your personal information. Please review it to understand our (demo) data practices. This is standard guidance for the project.",
+    "keywords": [
+      "privacy policy",
+      "data privacy",
+      "personal information"
+    ],
+    "alternatives": [
+      "How is my data used?",
+      "Where is the privacy policy?"
+    ],
+    "intent": "privacy_policy"
+  },
+  {
+    "id": "SUP006",
+    "category": "Customer Support",
+    "question": "How do I report suspicious activity on my account?",
+    "answer": "If you notice unauthorized orders, login alerts, or other suspicious activity: 1) Change your password immediately. 2) Log out of all sessions if the option exists. 3) Contact customer support urgently with details. 4) Monitor your bank/UPI statements. Early reporting helps protect your account. Sample security response for the demo.",
+    "keywords": [
+      "suspicious activity",
+      "unauthorized access",
+      "hacked account",
+      "fraud report"
+    ],
+    "alternatives": [
+      "Someone is using my account",
+      "I see unknown orders",
+      "Report account fraud"
+    ],
+    "intent": "report_suspicious"
+  },
+  {
+    "id": "SUP007",
+    "category": "Customer Support",
+    "question": "What are customer support availability hours?",
+    "answer": "For this demonstration project, assume customer support is available Monday to Saturday, 9 AM to 9 PM local time. Chatbot (QueryMate AI) is available 24/7 for FAQ assistance. Actual support hours would be listed on the real website's Contact page. Email tickets are usually responded to within 24-48 hours.",
+    "keywords": [
+      "support hours",
+      "customer care timing",
+      "when is support available",
+      "support time"
+    ],
+    "alternatives": [
+      "Is support available on Sunday?",
+      "What time does customer care work?"
+    ],
+    "intent": "support_availability"
+  },
+  {
+    "id": "SUP008",
+    "category": "Customer Support",
+    "question": "How can I submit feedback?",
+    "answer": "You can submit feedback through: the feedback form on the website, rating and review options after order delivery, or by emailing support. Constructive feedback about products, delivery, or the chatbot experience helps improve the service. Thank you for helping us improve this demonstration project!",
+    "keywords": [
+      "feedback",
+      "submit feedback",
+      "suggestions",
+      "rate experience"
+    ],
+    "alternatives": [
+      "I want to give feedback",
+      "How to share my suggestions?"
+    ],
+    "intent": "submit_feedback"
+  },
+  {
+    "id": "SUP009",
+    "category": "Customer Support",
+    "question": "What should I do if products are missing from a delivered package?",
+    "answer": "If products are missing upon delivery: Note it immediately, take photos of the package contents and invoice, and raise a 'Missing Item' request from My Orders or contact support with Order ID and details of missing items. Do not discard packaging until the issue is resolved. We will investigate and arrange replacement or refund as appropriate. Demonstration process.",
+    "keywords": [
+      "missing products",
+      "incomplete delivery",
+      "items missing from package"
+    ],
+    "alternatives": [
+      "Some items were not in the package",
+      "Package received but products missing"
+    ],
+    "intent": "missing_products_support"
+  },
+  {
+    "id": "SUP010",
+    "category": "Customer Support",
+    "question": "How do I stay safe while shopping online?",
+    "answer": "Safety tips: Shop only on official websites/apps, look for HTTPS, never share OTPs or passwords, use strong unique passwords, prefer UPI or trusted gateways, review seller ratings when applicable, and be cautious of deals that seem too good to be true. Keep software updated. These are general online shopping safety recommendations presented in this demo project.",
+    "keywords": [
+      "account safety",
+      "online shopping safety",
+      "safe shopping tips"
+    ],
+    "alternatives": [
+      "How to shop safely?",
+      "Security tips for online shopping"
+    ],
+    "intent": "shopping_safety"
+  },
+  {
+    "id": "PRD001",
+    "category": "Products",
+    "question": "How do I check product availability?",
+    "answer": "Product availability is shown on the product detail page ('In Stock', 'Only few left', or 'Out of Stock'). You can also see estimated delivery dates based on stock location. For out-of-stock items, you may have the option to notify me when available. Availability can change quickly. Demonstration stock display.",
+    "keywords": [
+      "product availability",
+      "in stock",
+      "out of stock",
+      "check stock"
+    ],
+    "alternatives": [
+      "Is this product available?",
+      "Do you have this item in stock?"
+    ],
+    "intent": "product_availability"
+  },
+  {
+    "id": "PRD002",
+    "category": "Products",
+    "question": "Where can I find detailed product descriptions?",
+    "answer": "Detailed product descriptions, specifications, features, material information, and care instructions are available on the product detail page. Scroll down to see full description, specs table, and often Q&A or reviews. Images and videos (if any) also help understand the product. Sample content structure for the demo.",
+    "keywords": [
+      "product description",
+      "product details",
+      "specifications",
+      "product info"
+    ],
+    "alternatives": [
+      "Tell me more about the product",
+      "Where are product specifications?"
+    ],
+    "intent": "product_description"
+  },
+  {
+    "id": "PRD003",
+    "category": "Products",
+    "question": "How can I read product reviews?",
+    "answer": "On the product page, scroll to the 'Ratings & Reviews' section. You can see overall rating, rating distribution, and individual customer reviews with photos in some cases. Filter by rating or sort by most recent/helpful. Reviews help gauge real-user experience. Demonstration review section description.",
+    "keywords": [
+      "product reviews",
+      "customer reviews",
+      "ratings",
+      "read reviews"
+    ],
+    "alternatives": [
+      "What do customers say about this product?",
+      "Where are the reviews?"
+    ],
+    "intent": "product_reviews"
+  },
+  {
+    "id": "PRD004",
+    "category": "Products",
+    "question": "How do I find the right size?",
+    "answer": "Most apparel and footwear product pages include a Size Chart or Size Guide link. Compare the measurements with your body measurements or a similar fitting garment. Customer reviews sometimes mention if an item runs large or small. When in doubt, check the return policy for size exchanges. Sample sizing guidance.",
+    "keywords": [
+      "size chart",
+      "size guide",
+      "which size",
+      "fit information"
+    ],
+    "alternatives": [
+      "How to choose the correct size?",
+      "Is there a size chart?"
+    ],
+    "intent": "size_information"
+  },
+  {
+    "id": "PRD005",
+    "category": "Products",
+    "question": "Can I compare products?",
+    "answer": "Yes. Many platforms allow you to add products to a comparison list (look for a 'Compare' checkbox or button). You can then view a side-by-side comparison of key specifications, prices, and ratings. This helps decide between similar items. Demonstration comparison feature concept.",
+    "keywords": [
+      "compare products",
+      "product comparison",
+      "compare items"
+    ],
+    "alternatives": [
+      "How to compare two products?",
+      "Side by side product comparison"
+    ],
+    "intent": "product_comparison"
+  },
+  {
+    "id": "PRD006",
+    "category": "Products",
+    "question": "Do you provide product recommendations?",
+    "answer": "Yes. Based on browsing history, cart items, and popular products, the platform may show recommendations such as 'You may also like', 'Frequently bought together', or personalized suggestions on the homepage. These are algorithmic suggestions to help discovery. In this demo project, recommendations are conceptual.",
+    "keywords": [
+      "product recommendations",
+      "suggested products",
+      "you may also like"
+    ],
+    "alternatives": [
+      "Can you recommend products?",
+      "Similar products suggestions"
+    ],
+    "intent": "product_recommendations"
+  },
+  {
+    "id": "PRD007",
+    "category": "Products",
+    "question": "What should I do if a product is out of stock?",
+    "answer": "If a product is out of stock: 1) Use 'Notify Me' if available to get an alert when it is back. 2) Check for similar alternative products. 3) Visit the page later as stock is replenished regularly. Wishlisting the item can also help you track it. Sample out-of-stock handling.",
+    "keywords": [
+      "out of stock",
+      "product unavailable",
+      "sold out",
+      "notify when available"
+    ],
+    "alternatives": [
+      "This item is out of stock what now?",
+      "When will the product be back in stock?"
+    ],
+    "intent": "out_of_stock"
+  },
+  {
+    "id": "PRD008",
+    "category": "Products",
+    "question": "How can I be sure the product is authentic?",
+    "answer": "In a real marketplace, authenticity is ensured through authorized sellers, brand verification, and quality checks. Look for 'Assured' or brand badges where available. Keep invoices for warranty. If you receive a suspected counterfeit, raise a return and report it immediately. For this demonstration project, assume all listed products are authentic sample items.",
+    "keywords": [
+      "authentic product",
+      "genuine",
+      "original product",
+      "counterfeit"
+    ],
+    "alternatives": [
+      "Are products genuine?",
+      "How do I know it is not fake?"
+    ],
+    "intent": "product_authenticity"
+  },
+  {
+    "id": "PRD009",
+    "category": "Products",
+    "question": "Where can I find product specifications?",
+    "answer": "Detailed technical specifications (dimensions, material, weight, technical features, compatibility, etc.) are listed in a dedicated 'Specifications' or 'Technical Details' section on the product page. This is especially useful for electronics, appliances, and technical products. Sample content layout for the demo.",
+    "keywords": [
+      "product specifications",
+      "tech specs",
+      "technical details",
+      "product specs"
+    ],
+    "alternatives": [
+      "Show me the specifications",
+      "What are the technical details?"
+    ],
+    "intent": "product_specifications"
+  },
+  {
+    "id": "PRD010",
+    "category": "Products",
+    "question": "How does product replacement work?",
+    "answer": "For eligible defective or wrong products, you can request a replacement instead of a refund during the return process. After the original item is picked up and verified, a replacement unit is shipped (subject to stock). Replacement is usually free for genuine quality issues. Follow the same return initiation steps and select 'Replacement'. Sample process.",
+    "keywords": [
+      "product replacement",
+      "replace product",
+      "get replacement"
+    ],
+    "alternatives": [
+      "Can I get a replacement instead of refund?",
+      "How to request product replacement?"
+    ],
+    "intent": "product_replacement"
+  },
+  {
+    "id": "SHP011",
+    "category": "Shopping Assistance",
+    "question": "How do I search for products?",
+    "answer": "Use the search bar at the top of the page. Type product name, brand, category, or keywords. You can use filters (price, brand, rating, size, etc.) on the search results page to narrow down options. Sorting by popularity, price, or newest is also available. Demonstration search guidance.",
+    "keywords": [
+      "search products",
+      "find products",
+      "how to search",
+      "product search"
+    ],
+    "alternatives": [
+      "How can I find a specific product?",
+      "Search bar usage"
+    ],
+    "intent": "search_products"
+  },
+  {
+    "id": "SHP012",
+    "category": "Shopping Assistance",
+    "question": "How do I add products to the cart?",
+    "answer": "On a product page, select size/color/variant if applicable, choose quantity, and click 'Add to Cart'. You can continue shopping or go to the cart to review. The cart icon usually shows the number of items. Some pages also offer 'Buy Now' for direct checkout. Sample cart interaction.",
+    "keywords": [
+      "add to cart",
+      "shopping cart",
+      "put in cart"
+    ],
+    "alternatives": [
+      "How to put items in cart?",
+      "Add product to my bag"
+    ],
+    "intent": "add_to_cart"
+  },
+  {
+    "id": "SHP013",
+    "category": "Shopping Assistance",
+    "question": "How do I remove products from the cart?",
+    "answer": "Open your Cart. Next to each item you will find a 'Remove' or trash icon. Click it to remove the item. You can also update quantities. Changes are usually saved automatically. Empty the entire cart if needed using available options. Demonstration cart management.",
+    "keywords": [
+      "remove from cart",
+      "delete cart item",
+      "clear cart"
+    ],
+    "alternatives": [
+      "How to delete an item from cart?",
+      "Remove product from my cart"
+    ],
+    "intent": "remove_from_cart"
+  },
+  {
+    "id": "SHP014",
+    "category": "Shopping Assistance",
+    "question": "How do I save products to my wishlist?",
+    "answer": "On a product page or listing, click the heart or 'Wishlist' icon. The item is saved to your Wishlist for later. You can view and manage your Wishlist from the account menu. From the Wishlist you can move items to cart when ready. Useful for planning purchases. Sample wishlist feature.",
+    "keywords": [
+      "wishlist",
+      "save for later",
+      "add to wishlist",
+      "favorites"
+    ],
+    "alternatives": [
+      "How to add to wishlist?",
+      "Save product for later"
+    ],
+    "intent": "wishlist"
+  },
+  {
+    "id": "SHP015",
+    "category": "Shopping Assistance",
+    "question": "How do I checkout?",
+    "answer": "After adding items to cart: 1) Open Cart and click 'Proceed to Checkout'. 2) Confirm or add shipping address. 3) Choose delivery speed if options exist. 4) Select payment method and complete payment. 5) Review the final order summary and place the order. You will receive confirmation with Order ID. Demonstration checkout steps.",
+    "keywords": [
+      "checkout",
+      "place order from cart",
+      "complete purchase"
+    ],
+    "alternatives": [
+      "How to complete my purchase?",
+      "Steps for checkout"
+    ],
+    "intent": "checkout"
+  },
+  {
+    "id": "SHP016",
+    "category": "Shopping Assistance",
+    "question": "How do I use gift cards?",
+    "answer": "If gift cards are supported: At checkout, look for 'Apply Gift Card' or 'Redeem Gift Card'. Enter the gift card number and PIN if required. The balance is applied to the order total. Remaining amount can be paid by another method. Check gift card balance in your account if the feature exists. Sample gift card usage for the demo.",
+    "keywords": [
+      "gift card",
+      "redeem gift card",
+      "use gift voucher"
+    ],
+    "alternatives": [
+      "How to redeem a gift card?",
+      "Can I pay with gift card?"
+    ],
+    "intent": "gift_cards"
+  },
+  {
+    "id": "SHP017",
+    "category": "Shopping Assistance",
+    "question": "How do I apply store credit?",
+    "answer": "Store credit (from previous returns or promotions) is usually applied automatically at checkout or selectable under payment options. Check your account wallet or store credit balance. Credit is typically applied before other payment methods. Expiry rules may apply. Demonstration store credit concept.",
+    "keywords": [
+      "store credit",
+      "wallet balance",
+      "apply credit"
+    ],
+    "alternatives": [
+      "How to use my store credit?",
+      "Where is my wallet balance?"
+    ],
+    "intent": "store_credit"
+  },
+  {
+    "id": "SHP018",
+    "category": "Shopping Assistance",
+    "question": "How can I subscribe to notifications?",
+    "answer": "You can manage notification preferences in your account settings (email, SMS, push). Enable alerts for order updates, offers, price drops, or back-in-stock. You can also subscribe to newsletters from the website footer. Adjust preferences anytime. Sample notification management for the project.",
+    "keywords": [
+      "notifications",
+      "subscribe alerts",
+      "email alerts",
+      "order notifications"
+    ],
+    "alternatives": [
+      "How to get order update SMS?",
+      "Enable notifications"
+    ],
+    "intent": "notifications"
+  },
+  {
+    "id": "SHP019",
+    "category": "Shopping Assistance",
+    "question": "How do I manage my shopping preferences?",
+    "answer": "In Account Settings you can often set preferred categories, sizes, communication preferences, and default addresses/payment methods. These help personalize recommendations and speed up checkout. Update them whenever your preferences change. Demonstration preference management concept.",
+    "keywords": [
+      "shopping preferences",
+      "preferences",
+      "personalization settings"
+    ],
+    "alternatives": [
+      "How to set my preferred size?",
+      "Manage account preferences"
+    ],
+    "intent": "shopping_preferences"
+  },
+  {
+    "id": "SHP020",
+    "category": "Shopping Assistance",
+    "question": "How do I compare products side by side?",
+    "answer": "Select the 'Compare' option on product cards or detail pages for up to a limited number of items (often 2-4). Then open the Compare view to see differences in price, ratings, key features, and specifications in a table format. This helps make informed choices. Sample comparison workflow.",
+    "keywords": [
+      "compare side by side",
+      "product compare tool"
+    ],
+    "alternatives": [
+      "How does product comparison work?",
+      "Compare features of products"
+    ],
+    "intent": "compare_side_by_side"
+  },
+  {
+    "id": "ORD011",
+    "category": "Orders",
+    "question": "Can I place an order without creating an account?",
+    "answer": "Guest checkout is supported in many online stores. You can place an order by providing your email and shipping details without registering. However, creating an account lets you track orders easily, save addresses, and view order history. For this demonstration project, both guest and registered checkout concepts are supported in the sample policies.",
+    "keywords": [
+      "guest checkout",
+      "order without account",
+      "buy without login"
+    ],
+    "alternatives": [
+      "Do I need an account to buy?",
+      "Can I checkout as guest?"
+    ],
+    "intent": "guest_checkout"
+  },
+  {
+    "id": "SHP021",
+    "category": "Shipping and Delivery",
+    "question": "How do I know my order has been shipped?",
+    "answer": "When your order is shipped you typically receive an email and/or SMS containing the tracking number and a link to track the package. The order status in My Orders also changes to Shipped. You can use the tracking number on the courier website for more detailed movement updates. Sample notification flow for the demo.",
+    "keywords": [
+      "order shipped",
+      "shipping confirmation",
+      "dispatched"
+    ],
+    "alternatives": [
+      "When will I get shipping confirmation?",
+      "How do I know it has been dispatched?"
+    ],
+    "intent": "shipping_confirmation"
+  },
+  {
+    "id": "RET013",
+    "category": "Returns and Refunds",
+    "question": "Can I return a product after the return window?",
+    "answer": "Returns after the stated return window (usually 7-15 days) are generally not accepted. In exceptional cases such as manufacturing defects discovered later, you may contact support with proof and the team may review on a case-by-case basis. Warranty claims follow the manufacturer warranty process. Demonstration policy only.",
+    "keywords": [
+      "return after window",
+      "late return",
+      "expired return period"
+    ],
+    "alternatives": [
+      "My return period is over can I still return?",
+      "Return after 15 days"
+    ],
+    "intent": "late_return"
+  },
+  {
+    "id": "PAY011",
+    "category": "Payments",
+    "question": "How does net banking payment work?",
+    "answer": "Select Net Banking at checkout, choose your bank from the list, and you will be redirected to your bank secure payment page. Log in with your net banking credentials, authorize the payment, and you will be redirected back to the store with a confirmation. Never share your banking password on any site other than your bank official page. Sample flow for the demo.",
+    "keywords": [
+      "net banking",
+      "internet banking",
+      "bank transfer payment"
+    ],
+    "alternatives": [
+      "Can I pay using net banking?",
+      "How to use internet banking for payment?"
+    ],
+    "intent": "net_banking"
+  },
+  {
+    "id": "DIS011",
+    "category": "Discounts and Offers",
+    "question": "How do I find the best available coupon?",
+    "answer": "Check the Offers or Deals section on the homepage, product pages, and the coupon field at checkout which may show applicable offers. Some sites also display bank offers and payment-method specific discounts. Always read the terms (minimum order value, validity, exclusions) before applying. Demonstration guidance only.",
+    "keywords": [
+      "best coupon",
+      "find offers",
+      "available coupons",
+      "deals"
+    ],
+    "alternatives": [
+      "Where can I see all coupons?",
+      "How to get the maximum discount?"
+    ],
+    "intent": "find_coupons"
+  },
+  {
+    "id": "ACC011",
+    "category": "Accounts",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "If two-factor authentication (2FA) is available, go to Account Settings, Security and enable 2FA. You may link an authenticator app or use OTP via SMS or email as the second factor. Enabling 2FA significantly improves account security. Availability depends on the platform implementation. Sample security feature description for this project.",
+    "keywords": [
+      "two factor",
+      "2FA",
+      "enable 2FA",
+      "otp login security"
+    ],
+    "alternatives": [
+      "How to turn on two-factor authentication?",
+      "Add extra security to my account"
+    ],
+    "intent": "enable_2fa"
+  },
+  {
+    "id": "SUP011",
+    "category": "Customer Support",
+    "question": "How long does customer support take to respond?",
+    "answer": "Live chat and phone support during business hours aim to respond within a few minutes. Email or ticket-based support typically responds within 24-48 hours. Complex issues involving refunds or investigations may take longer. The QueryMate AI chatbot is available 24/7 for FAQ-style questions. Sample response-time expectations for the demo.",
+    "keywords": [
+      "support response time",
+      "how long for reply",
+      "ticket response"
+    ],
+    "alternatives": [
+      "When will support reply to my ticket?",
+      "How fast is customer care?"
+    ],
+    "intent": "support_response_time"
+  },
+  {
+    "id": "PRD011",
+    "category": "Products",
+    "question": "Are product prices inclusive of taxes?",
+    "answer": "In many regions product prices displayed on the site are inclusive of applicable taxes such as GST. The final order summary at checkout shows the tax breakdown if required. Shipping charges are usually listed separately. Always review the order summary before confirming payment. Sample pricing information for the demonstration project.",
+    "keywords": [
+      "price tax",
+      "GST included",
+      "taxes on product",
+      "inclusive of tax"
+    ],
+    "alternatives": [
+      "Does the price include GST?",
+      "Are taxes extra?"
+    ],
+    "intent": "price_taxes"
+  }
+]
